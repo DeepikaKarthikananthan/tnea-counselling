@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.Python
+venv/
+.venv/
+env/
+
+# Environment (never commit secrets)
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env.local
+
+# Data & credentials
+backend/data/raw/
+backend/data/cleaned/*.csv
+*.json
+!frontend/components.json
+!**/package.json
+!**/tsconfig.json
+serviceAccount*.json
+firebase-adminsdk*.json
+
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs & coverage
+*.log
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Kaggle
+.kaggle/
